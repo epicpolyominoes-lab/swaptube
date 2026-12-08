@@ -31,8 +31,8 @@ fi
 LATEST=${LATEST%/}
 
 SOURCE_VIDEO=""
-if [ -f "${LATEST}/Video.mkv" ]; then
-    SOURCE_VIDEO="${LATEST}/Video.mkv"
+if [ -f "${LATEST}/Video.mp4" ]; then
+    SOURCE_VIDEO="${LATEST}/Video.mp4"
 elif [ -f "${LATEST}/Video.mp4" ]; then
     SOURCE_VIDEO="${LATEST}/Video.mp4"
 fi
