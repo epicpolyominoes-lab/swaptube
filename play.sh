@@ -33,8 +33,8 @@ ultimate_subdir=$(ls -1d out/${PROJECT_NAME}/*/ 2>/dev/null | sort | tail -n 1)
 
 if [ -n "$ultimate_subdir" ]; then
     file_path=""
-    if [ -f "${ultimate_subdir}Video.mkv" ]; then
-        file_path="${ultimate_subdir}Video.mkv"
+    if [ -f "${ultimate_subdir}Video.mp4" ]; then
+        file_path="${ultimate_subdir}Video.mp4"
     elif [ -f "${ultimate_subdir}Video.mp4" ]; then
         file_path="${ultimate_subdir}Video.mp4"
     fi
